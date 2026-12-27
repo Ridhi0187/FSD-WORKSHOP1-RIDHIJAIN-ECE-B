@@ -1,0 +1,7 @@
+* { box-sizing: border-box; } body { margin: 0; font-family: Arial, sans-serif; background: #f3f6fb; color: #182235; }
+.container { max-width: 1000px; margin: 40px auto; padding: 28px; background: white; border-radius: 12px; box-shadow: 0 4px 18px #00000012; }
+h1 { color: #17406b; } .student-form { display: flex; flex-wrap: wrap; gap: 10px; }
+input { flex: 1 1 150px; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; }
+button { padding: 11px 16px; border: 0; border-radius: 6px; background: #1769aa; color: white; cursor: pointer; }
+button.delete { background: #b42318; } .table-wrap { overflow-x: auto; } table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { padding: 12px; border-bottom: 1px solid #e2e8f0; text-align: left; } th { background: #edf4fb; }
