@@ -1,0 +1,12 @@
+MAC / WINDOWS QUICK START
+1. Install Node.js LTS and verify: node --version ; npm --version
+2. Open this folder in VS Code.
+3. For each Node experiment, open its folder in terminal and run npm install, then the run command in that experiment README.
+4. MongoDB experiments 7 and 8 require MongoDB running locally or an Atlas connection and mongosh.
+5. Experiment 9 requires MongoDB and a local .env copied from .env.example.
+6. Experiment 11 and 12 Docker steps require Docker Desktop running.
+7. For Postman tests, use the exact method, URL and JSON body documented in each README.
+8. Capture your own terminal/browser/Postman/MongoDB screenshots and save them in the root output folder.
+9. Update your name, roll number and branch in root README.md. Commit and push each experiment after verifying it.
+
+NOTE: Experiments 7 and 8 are mongosh commands/scripts, not JavaScript programs to run with node.
