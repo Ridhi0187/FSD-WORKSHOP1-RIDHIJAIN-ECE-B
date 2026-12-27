@@ -1,0 +1,1 @@
+Save genuine screenshots here using names such as Experiment-01.png or Experiment-05-GET.png. Do not use sample/fabricated screenshots as evidence.
