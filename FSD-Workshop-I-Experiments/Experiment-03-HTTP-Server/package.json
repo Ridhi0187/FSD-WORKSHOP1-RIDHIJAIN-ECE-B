@@ -1,0 +1,11 @@
+{
+  "name": "exp03-http-server",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I experiment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {},
+  "type": "module"
+}

@@ -1,0 +1,16 @@
+{
+  "name": "exp09-student-rest-api",
+  "version": "1.0.0",
+  "description": "FSD Workshop-I experiment",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "mongoose": "^8.9.5",
+    "dotenv": "^16.4.7"
+  },
+  "type": "module"
+}
