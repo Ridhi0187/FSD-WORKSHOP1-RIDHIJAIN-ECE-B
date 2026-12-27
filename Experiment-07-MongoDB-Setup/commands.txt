@@ -1,0 +1,10 @@
+# Open local mongosh, then enter these commands one by one:
+use studentDB
+db.createCollection("students")
+db.students.insertOne({ rollNo: "ECE001", name: "Aarav Sharma", age: 20, branch: "ECE" })
+show dbs
+show collections
+db.students.find()
+
+# If collection already exists, createCollection may report NamespaceExists.
+# In that case, skip createCollection and continue with insertOne/find.
